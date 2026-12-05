@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Страницы народного подвига. Битва за Москву 1941–1942</title>
+  <meta name="description" content="Цифровой архив и интерактивный музей: повседневная жизнь и тыл столицы в 1941–1942 гг.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="logo" href="#hero">АРХИВ 1941 <span>•</span> МОСКВА</a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#scale">Масштаб 1941</a>
+      <a href="#alarm">Воздушная тревога</a>
+      <a href="#chronicle">Хроника осени</a>
+      <a href="#map">Карта тыла</a>
+      <a href="#compare">Было / Стало</a>
+      <a href="#faces">Лица тыла</a>
+      <a href="#sources">Источники</a>
+    </nav>
+    <button class="audio-btn" id="audioBtn" type="button" aria-pressed="false">
+      <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="audio-label">Голос Москвы (Аудио)</span>
+    </button>
+    <audio id="bgAudio" src="assets/govorit-moskva.mp3" preload="none" loop></audio>
+  </header>
+
+  <main>
+    <section class="screen dark hero" id="hero">
+      <div class="hero-bg" style="background-image:url('aero.jpg')"></div>
+      <div class="searchlight" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="vignette" aria-hidden="true"></div>
+      <div class="wrap hero-content">
+        <p class="kicker reveal">ЦИФРОВОЙ АРХИВ И ИНТЕРАКТИВНЫЙ МУЗЕЙ • 85-ЛЕТИЮ КОНТРНАСТУПЛЕНИЯ ПОСВЯЩАЕТСЯ</p>
+        <h1 class="reveal">БИТВА ЗА МОСКВУ: <em>ПОВСЕДНЕВНАЯ ЖИЗНЬ</em> И ТЫЛ СТОЛИЦЫ</h1>
+        <p class="lead reveal">Осенью и зимой 1941–1942 годов обычные москвичи — рабочие, студенты, домохозяйки, подростки — рыли рвы, дежурили на крышах, выпускали снаряды и спускались в метро, чтобы утром снова идти на смену. Это архив их подвига.</p>
+        <a class="btn" href="#scale" data-scroll>Войти в архив</a>
+      </div>
+      <div class="scroll-hint" aria-hidden="true">листайте ↓</div>
+    </section>
+
+    <section class="screen light scale" id="scale">
+      <div class="giant-year" id="giantYear" aria-hidden="true">1941</div>
+      <div class="wrap">
+        <p class="kicker red reveal">Экран 02 • Масштаб угрозы</p>
+        <h2 class="reveal">ГОРОД, КОТОРЫЙ <em>НЕ СДАЛСЯ</em></h2>
+        <div class="stats">
+          <article class="stat reveal">
+            <div class="num"><span data-count="500000" data-prefix="" data-suffix="+">0</span></div>
+            <p><strong>москвичей</strong>, преимущественно женщин и подростков, вышли на строительство оборонительных рубежей вокруг столицы.</p>
+          </article>
+          <article class="stat reveal">
+            <div class="num"><span data-count="120" data-prefix="В " data-suffix=" РАЗ">0</span></div>
+            <p>увеличился выпуск <strong>боеприпасов и вооружения</strong> на московских предприятиях, перешедших на круглосуточный режим работы.</p>
+          </article>
+          <article class="stat reveal">
+            <div class="num"><span data-count="24" data-prefix="" data-suffix="/7">0</span></div>
+            <p><strong>метрополитен</strong> днём работал как транспорт, а ночью превращался в бомбоубежище для полумиллиона горожан.</p>
+          </article>
+        </div>
+        <div class="gallery">
+          <figure class="frame reveal">
+            <img src="assets/ethi.jpg" alt="Противотанковые ежи на улицах Москвы" loading="lazy" data-lightbox="Противотанковые ежи на улицах Москвы">
+            <figcaption>Противотанковые ежи на улицах Москвы</figcaption>
+          </figure>
+          <figure class="frame reveal">
+            <img src="assets/krest.jpg" alt="Заклеенные бумажными лентами окна" loading="lazy" data-lightbox="Заклеенные бумажными лентами окна для защиты от взрывной волны">
+            <figcaption>Заклеенные бумажными лентами окна для защиты от взрывной волны</figcaption>
+          </figure>
+          <figure class="frame reveal">
+            <img src="assets/aero1.jpg" alt="Аэростаты воздушного заграждения над городом" loading="lazy" data-lightbox="Аэростаты воздушного заграждения над городом">
+            <figcaption>Аэростаты воздушного заграждения над городом</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen dark alarm" id="alarm">
+      <div class="vignette" aria-hidden="true"></div>
+      <div class="wrap two-col">
+        <div class="col-text">
+          <p class="kicker reveal">Экран 03 • Защита неба и ПВО</p>
+          <h2 class="reveal">ГРАЖДАНЕ, <em>ВОЗДУШНАЯ ТРЕВОГА!</em>..</h2>
+          <p class="reveal">В ночь на 22 июля 1941 года, ровно через месяц после начала войны, над Москвой появились первые крупные соединения люфтваффе. Налёт был массированным: сотни самолётов шли волнами. Но прорваться к центру удалось лишь немногим — заградительный огонь зениток, ночные истребители и <mark>аэростаты воздушного заграждения</mark> встретили врага на дальних подступах.</p>
+          <p class="reveal">Каждую ночь на крыши поднимались бойцы местной противовоздушной обороны (МПВО): они сбрасывали и гасили <mark>зажигательные бомбы</mark>, дежурили у чердачных люков, помогали раненым. Город погружался во тьму: окна заклеивали бумажными крестами, на фонари надевали маскировочные колпаки, а на стёкла трамваев наносили синюю краску.</p>
+          <p class="reveal">Голос диктора Юрия Левитана, звучавший по радио, для москвичей был голосом самой страны — и в дни тревоги, и в дни надежды.</p>
+
+          <div class="teletype reveal" id="teletype">
+            <div class="tt-head"><span>СОВИНФОРМБЮРО • 12.12.1941</span><span class="tt-led" id="ttLed"></span></div>
+            <pre class="tt-body" id="ttBody" aria-live="polite">[ЛЕНТА ПУСТА. НАЖМИТЕ «ПРИНЯТЬ СВОДКУ»]</pre>
+            <div class="tt-actions">
+              <button class="btn small" id="ttBtn" type="button">Принять сводку</button>
+            </div>
+            <div class="players">
+              <label>Левитан — сообщение военных лет
+                <audio controls preload="none" src="assets/levitan.mp3" data-exclusive></audio>
+              </label>
+              <label>Левитан — сводка 12 декабря
+                <audio controls preload="none" src="assets/levitan-dec12.mp3" data-exclusive></audio>
+              </label>
+            </div>
+          </div>
+        </div>
+        <div class="col-collage reveal">
+          <figure class="collage-a frame dark-frame">
+            <img src="assets/tank.webp" alt="Зенитный расчет на защите московского неба" loading="lazy" data-lightbox="Зенитный расчет на защите московского неба">
+            <figcaption>Зенитный расчет на защите московского неба</figcaption>
+          </figure>
+          <figure class="collage-b frame dark-frame">
+            <img src="assets/aero2.jpg" alt="Аэростаты над Москвой" loading="lazy" data-lightbox="Аэростаты воздушного заграждения над Москвой">
+            <figcaption>Небо над Москвой, аэростаты воздушного заграждения, 1941</figcaption>
+          </figure>
+          <div class="stamp" aria-hidden="true">ВОЗДУШНАЯ<br>ТРЕВОГА</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen light chronicle" id="chronicle">
+      <div class="wrap">
+        <p class="kicker red reveal">Экран 04 • Хроника тревожной осени</p>
+        <h2 class="reveal">ТРИ ДАТЫ, <em>РЕШИВШИЕ СУДЬБУ</em> СТОЛИЦЫ</h2>
+        <div class="tabs reveal" role="tablist" aria-label="Даты хроники" id="tabs"></div>
+        <div class="tab-panel" id="tabPanel" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="screen dark map" id="map">
+      <div class="vignette" aria-hidden="true"></div>
+      <div class="wrap">
+        <p class="kicker reveal">Экран 05 • Интерактивная карта</p>
+        <h2 class="reveal">КАРТА <em>ТЫЛОВОЙ</em> МОСКВЫ</h2>
+        <p class="reveal map-hint">Нажмите на пульсирующую точку, чтобы открыть досье объекта.</p>
+        <div class="map-grid">
+          <div class="map-box reveal">
+            <svg id="mapSvg" viewBox="0 0 600 560" role="img" aria-label="Схема центра Москвы">
+              <rect width="600" height="560" fill="#1d1d1d"/>
+              <path class="river" d="M-10 420 C 80 400, 140 330, 230 340 S 330 440, 400 400 S 470 270, 420 210 S 480 90, 620 60"/>
+              <ellipse class="ring" cx="300" cy="270" rx="250" ry="225"/>
+              <ellipse class="ring thin" cx="300" cy="270" rx="150" ry="132"/>
+              <path class="boulevard" d="M200 330 C 170 250, 210 160, 300 140 C 390 120, 440 190, 430 260"/>
+              <path class="street" d="M300 270 L 300 20 M300 270 L 560 200 M300 270 L 40 200 M300 270 L 120 500"/>
+              <text x="318" y="262" class="map-label">КРЕМЛЬ</text>
+              <text x="440" y="80" class="map-label dim">Садовое кольцо</text>
+              <text x="210" y="165" class="map-label dim">Бульварное кольцо</text>
+              <g id="pointsLayer"></g>
+            </svg>
+          </div>
+          <aside class="dossier reveal" id="dossier" aria-live="polite"></aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen light compare" id="compare">
+      <div class="wrap">
+        <p class="kicker red reveal">Экран 06 • Было / Стало</p>
+        <h2 class="reveal">ОДИН РАКУРС — <em>ДВЕ ЭПОХИ</em></h2>
+        <div class="compare-box reveal" id="compareBox">
+          <img class="cmp-img" src="assets/kreml.webp" alt="Замаскированный Кремль, 1941" draggable="false">
+          <div class="cmp-top" id="cmpTop">
+            <img class="cmp-img" src="assets/moskow-now.jpg" alt="Современный вид Кремля" draggable="false">
+          </div>
+          <span class="cmp-tag left">1941 ГОД</span>
+          <span class="cmp-tag right">НАШИ ДНИ</span>
+          <div class="cmp-handle" id="cmpHandle" role="slider" tabindex="0" aria-label="Сравнение: 1941 и наши дни" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span></span></div>
+        </div>
+        <p class="cmp-note reveal">Слева — Кремль в дни обороны, справа — современный вид. Потяните ползунок.</p>
+
+        <h3 class="sub reveal" id="faces">ЛИЦА ТЫЛА</h3>
+        <div class="faces" id="facesGrid"></div>
+      </div>
+    </section>
+
+    <section class="screen dark sources" id="sources">
+      <div class="vignette" aria-hidden="true"></div>
+      <div class="wrap">
+        <p class="kicker reveal">Экран 07 • Архивная справка</p>
+        <h2 class="reveal">ИСТОЧНИКИ <em>И АВТОРЫ</em></h2>
+        <div class="src-grid">
+          <ol class="src-list reveal">
+            <li>Российский государственный архив кинофотофонодокументов (РГАКФД)</li>
+            <li>Государственный информационный ресурс «Память народа»</li>
+            <li>Архив периодической печати 1941–1942 гг.: газеты «Правда» и «Вечерняя Москва»</li>
+            <li>Исторический фотоархив PastVu</li>
+          </ol>
+          <div class="authors reveal">
+            <h3>КОМАНДА ПРОЕКТА</h3>
+            <p>Авторы проекта: Амелина А. А, Дьячкова Е. Д, Матвеев И. В: 2ИСиП-725</p>
+            <p>Научный руководитель: Шкурина Е. С.</p>
+            <p class="college">Колледж информатики и программирования Финансового университета, Москва, 2026</p>
+          </div>
+        </div>
+        <p class="copy">© Студенческий конкурс КИПФИН • Образовательный некоммерческий проект</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр документа" hidden>
+    <button class="lb-close" id="lbClose" type="button" aria-label="Закрыть">✕</button>
+    <figure>
+      <img id="lbImg" src="assets/logo.jpg" alt="">
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+  </div>
+</body>
+</html>
